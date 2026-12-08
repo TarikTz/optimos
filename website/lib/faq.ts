@@ -32,7 +32,7 @@ export const FAQ_DATA = [
   {
     question: "Will it overwrite my original images?",
     answer:
-      "When you optimize a file without changing its format, it is replaced, but only if the new file is smaller, and Undo restores the originals until you close the window. Converting to another format always writes a new file and keeps the original. In Preferences you can choose to save copies instead.",
+      "Optimizing without changing the format replaces the file, but only when the result is smaller. Undo restores the originals until you close the window. Converting to another format always writes a new file and keeps the original. In Preferences you can choose to save copies instead.",
   },
   {
     question: "Which formats does it support?",

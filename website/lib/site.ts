@@ -3,7 +3,7 @@ export const SITE = {
   name: "OptimosApp",
   slogan: "Capture. Optimize. Convert.",
   description:
-    "Free, open-source Mac app to capture screenshots, annotate and hide details, then optimize and convert images to WebP, JPEG or PNG. Private: it all runs on your Mac.",
+    "Free, open-source Mac app to capture screenshots, annotate and hide details, then optimize and convert images to WebP, JPEG or PNG. Everything runs on your Mac.",
   author: "Tarik Omercehajic",
   // Public contact address, shown on the support and privacy pages.
   contactEmail: "tarik.omercehajic@gmail.com",

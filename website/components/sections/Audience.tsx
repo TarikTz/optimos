@@ -18,7 +18,7 @@ const groups = [
     points: [
       "Cap the longest side at 1920 or 1280 px and keep the quality",
       "Drop a whole folder and everything is optimized together",
-      "Blur faces and names, and nothing leaves your Mac",
+      "Blur faces and names. Nothing leaves your Mac",
     ],
   },
 ];

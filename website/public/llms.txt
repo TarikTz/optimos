@@ -1,0 +1,25 @@
+# OptimosApp
+
+> OptimosApp is a free, open-source Mac app for taking screenshots, annotating them, hiding private details, and optimizing or converting images to WebP, JPEG or PNG. All processing happens on the user's Mac; nothing is uploaded. It has no account, subscription, advertising or tracking. Released under the MIT license.
+
+## Facts
+
+- Price: free. No paid tiers, subscriptions or in-app purchases.
+- Platform: Mac with Apple silicon, macOS 26 or later.
+- Privacy: the app never connects to the internet. Screenshots and images are processed locally.
+- Source code: https://github.com/TarikTz/optimos (MIT license)
+- Windows: in development as a separate app. Not available yet.
+- Developer: Tarik Omercehajic. Contact: tarik.omercehajic@gmail.com
+
+## Features
+
+- Capture: press a shortcut and drag over any area, or press Space to pick a whole window. Works from the menu bar.
+- Annotate and hide: draw rectangles, circles, arrows and lines, highlight text, number steps and add notes. Pixelate or blur sensitive areas; the effect is applied to the image pixels, so the hidden detail is not stored in the saved file.
+- Optimize and convert: drop files or folders in; choose Lossless, Balanced or Smallest; convert between PNG, JPEG and WebP; open and convert HEIC, TIFF and BMP to PNG, JPEG or WebP; cap the longest side.
+
+## Key pages
+
+- [Home](https://optimos.075codes.com/): overview, features, install steps and FAQ
+- [Support](https://optimos.075codes.com/support): fixes for Screen Recording permission, first-launch warnings and shortcuts
+- [Privacy policy](https://optimos.075codes.com/privacy): what the app and website do and do not collect
+- [Download (DMG)](https://github.com/TarikTz/optimos/releases/latest/download/OptimosApp.dmg): latest release from GitHub Releases

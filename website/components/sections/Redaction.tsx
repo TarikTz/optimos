@@ -33,8 +33,8 @@ export default function Redaction() {
         <div className="flex flex-col items-start gap-8">
           <h2 className="display-section">Share the screenshot, not the secrets</h2>
           <p className="max-w-md text-lg leading-relaxed text-white/60">
-            Hide an API key, an email address or a face with one drag. What you hide is gone from the file, not just
-            covered up.
+            Hide an API key, an email address or a face with one drag. The hidden part is changed in the file itself,
+            so the original cannot be recovered from it.
           </p>
           <dl className="flex max-w-md flex-col gap-6">
             {points.map((p) => (
@@ -84,7 +84,7 @@ export default function Redaction() {
             </pre>
           </div>
           <p className="text-sm text-white/50">
-            A demo of the effect. In the app, the same patch is drawn into the image you copy or save.
+            A demo of the effect. In the app, the same effect is applied to the image you copy or save.
           </p>
         </div>
       </div>

@@ -83,8 +83,9 @@ export default function Hero() {
             Convert.
           </h1>
           <p className="max-w-lg text-lg leading-relaxed text-slate">
-            Take a screenshot with one shortcut, mark it up, hide the private parts, and shrink it before it leaves
-            your Mac. Drop in any image to make it smaller or turn it into WebP.
+            OptimosApp is a free, open-source Mac app for screenshots and images. Take a screenshot with one shortcut,
+            mark it up, hide the private parts, and shrink it before it leaves your Mac. Drop in any image to make it
+            smaller or turn it into WebP.
           </p>
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
             {capabilities.map(({ icon: Icon, label }) => (

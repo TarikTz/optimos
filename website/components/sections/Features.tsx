@@ -21,11 +21,11 @@ export const FEATURES: Feature[] = [
   {
     id: "annotate",
     title: "Mark it up. Hide what shouldn't be seen.",
-    body: "Draw rectangles, circles, arrows and lines, highlight text, number the steps and add notes. Every mark is an object you can move, resize, recolour and undo.",
+    body: "Draw rectangles, circles, arrows and lines, highlight text, number the steps and add notes. Every mark is an object you can move, resize, recolor and undo.",
     points: [
       "Pixelate or blur passwords, emails, keys and faces",
       "Undo and redo every step",
-      "Colour and size pickers for each mark",
+      "Color and size pickers for each mark",
     ],
     visual: <CaptureMockup annotated />,
   },

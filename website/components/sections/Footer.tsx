@@ -30,6 +30,12 @@ export default function Footer() {
             )}
           </div>
           <div className="flex flex-col gap-2 text-sm">
+            <span className="font-medium text-ink">Guides</span>
+            <a className="text-slate hover:text-ink" href="/heic-to-jpeg">HEIC to JPEG</a>
+            <a className="text-slate hover:text-ink" href="/png-to-webp">PNG to WebP</a>
+            <a className="text-slate hover:text-ink" href="/compress-png">Compress PNG</a>
+          </div>
+          <div className="flex flex-col gap-2 text-sm">
             <span className="font-medium text-ink">Built with</span>
             {tools.map(([name, href]) => (
               <a key={name} className="text-slate hover:text-ink" href={href}>{name}</a>
